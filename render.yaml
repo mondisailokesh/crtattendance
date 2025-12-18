@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: crt-attendance-service
+    env: node
+    branch: main
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm run start
+    envVars:
+      - key: MONGODB_URI
+        sync: false
